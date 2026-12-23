@@ -12,6 +12,8 @@
 
 > 🔗 **La modélisation est publiée dans un dépôt dédié : [marketing-depot-terme](https://github.com/Taxtel-Data-IA/marketing-depot-terme)** (notebook, fonctions et rapport). Le présent dépôt porte sur la **restitution** des résultats.
 
+[![Ouvrir dans Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)]([https://votre-app.streamlit.app](https://marketing-depot-terme-app-taxtel-liora-promo-2023.streamlit.app/))
+
 ## 💡 Pourquoi ce projet
 Un bon modèle ne suffit pas à réussir un projet de Machine Learning. Les décideurs doivent aussi comprendre ce qu’il apporte, sur quoi il s’appuie et quelles sont ses limites. Cette application met en avant le **data storytelling** : passer des données et des métriques à un récit qui aide à décider.
 
