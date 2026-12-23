@@ -14,13 +14,17 @@
 
 <div align="center">
 
-### 🎬 Sans rien installer, découvrez le modèle en action sur le site ci-dessous $\color{#FF4B4B}{\small\swarrow}$ 
+### 🎬 Sans rien installer, découvrez le modèle en action sur le site ci-dessous $\color{#FF4B4B}{\small\swarrow}$
 
-<a href="https://marketing-depot-terme-taxtel-liora-promo-2023.streamlit.app">
-  <img src="https://img.shields.io/badge/%F0%9F%9A%80_Lancer_l'application-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Lancer l'application">
-</a>
+<p>
+  <a href="https://marketing-depot-terme-taxtel-liora-promo-2023.streamlit.app">
+    <img src="https://img.shields.io/badge/%F0%9F%9A%80_Lancer_l'application-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Lancer l'application">
+  </a>
+</p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=FF4B4B&center=true&vCenter=true&width=600&lines=Quels+clients+contacter+en+priorit%C3%A9+%3F;Du+mod%C3%A8le+%C3%A0+la+d%C3%A9cision+m%C3%A9tier;Testez+l'application+en+ligne+!" alt="Quels clients contacter en priorité ?">
+<p>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=FF4B4B&center=true&vCenter=true&width=600&lines=Quels+clients+contacter+en+priorit%C3%A9+%3F;Du+mod%C3%A8le+%C3%A0+la+d%C3%A9cision+m%C3%A9tier;Testez+l'application+en+ligne+!" alt="Quels clients contacter en priorité ?">
+</p>
 
 </div>
 
