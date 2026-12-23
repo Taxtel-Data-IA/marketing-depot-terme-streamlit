@@ -17,7 +17,7 @@
 ### 🎬 Sans rien installer, découvrez le modèle en action sur le site ci-dessous $\color{#FF4B4B}{\small\swarrow}$
 
 <p>
-  <a href="https://marketing-depot-terme-taxtel-liora-promo-2023.streamlit.app">
+  <a href="https://marketing-depot-terme-app-taxtel-liora-promo-2023.streamlit.app/">
     <img src="https://img.shields.io/badge/%F0%9F%9A%80_Lancer_l'application-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Lancer l'application">
   </a>
 </p>
