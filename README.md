@@ -12,7 +12,17 @@
 
 > 🔗 **La modélisation est publiée dans un dépôt dédié : [marketing-depot-terme](https://github.com/Taxtel-Data-IA/marketing-depot-terme)** (notebook, fonctions et rapport). Le présent dépôt porte sur la **restitution** des résultats.
 
-[![Ouvrir dans Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://marketing-depot-terme-app-taxtel-liora-promo-2023.streamlit.app)
+<div align="center">
+
+### 🎬 Sans rien installer, découvrez le modèle en action sur le site ci-dessous $\color{#FF4B4B}{\small\swarrow}$ 
+
+<a href="https://marketing-depot-terme-taxtel-liora-promo-2023.streamlit.app">
+  <img src="https://img.shields.io/badge/%F0%9F%9A%80_Lancer_l'application-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Lancer l'application">
+</a>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=FF4B4B&center=true&vCenter=true&width=600&lines=Quels+clients+contacter+en+priorit%C3%A9+%3F;Du+mod%C3%A8le+%C3%A0+la+d%C3%A9cision+m%C3%A9tier;Testez+l'application+en+ligne+!" alt="Quels clients contacter en priorité ?">
+
+</div>
 
 ## 💡 Pourquoi ce projet
 Un bon modèle ne suffit pas à réussir un projet de Machine Learning. Les décideurs doivent aussi comprendre ce qu’il apporte, sur quoi il s’appuie et quelles sont ses limites. Cette application met en avant le **data storytelling** : passer des données et des métriques à un récit qui aide à décider.
