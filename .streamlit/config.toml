@@ -1,0 +1,12 @@
+[theme]
+primaryColor = "#ff7900"
+backgroundColor = "#000000"
+secondaryBackgroundColor = "#333333"
+textColor = "#ffffff"
+
+[browser]
+gatherUsageStats = false
+
+[runner]
+fastReruns = true
+
