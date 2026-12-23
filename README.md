@@ -65,5 +65,6 @@ streamlit run streamlit_projet_marketing.py
 ## 👥 Team Projet Marketing
 Projet réalisé dans le cadre de la formation Data Analyst (promotion d’octobre 2023) par une équipe internationale :
 
-- 👤 Rivoniaina Tantely RABEMANANJARA (Madagascar 🇲🇬)
 - 🤝 4 collègues (Maroc 🇲🇦, Cameroun 🇨🇲 et Guinée Conakry 🇬🇳)
+- 👤 [Rivoniaina Tantely RABEMANANJARA](https://www.linkedin.com/in/tantely-rivoniaina-rabemananjara/) (Madagascar 🇲🇬)
+
