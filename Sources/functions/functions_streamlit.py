@@ -13,6 +13,7 @@ import plotly.graph_objects as go
 import ipywidgets as widgets
 from IPython.display import display
 import streamlit as st
+st.set_page_config(layout="wide")
 from PIL import Image, ImageDraw, ImageOps
 import io
 from sklearn.model_selection import train_test_split
